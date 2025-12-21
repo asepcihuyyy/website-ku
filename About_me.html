@@ -14,14 +14,15 @@
             font-family: 'Segoe UI', Arial, sans-serif;
         }
 
-        body {
-            height: 100vh;
-            background: radial-gradient(circle at top, #1f3b44, #0b1f24);
-            color: white;
-            overflow: hidden;
-            padding-top: 25px;
+     body {
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #1f3b44, #0b1f24);
+    color: white;
+    overflow-x: hidden;
+    overflow-y: auto;
+    padding-top: 25px;
+}
 
-        }
 
         .content {
             max-width: 600px;
@@ -43,6 +44,66 @@
             height: 100%;
             object-fit: cover;
         }
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 60px 40px 20px;
+    gap: 20px;
+}
+
+.header .text h1 {
+    font-size: 32px;
+    margin-bottom: 6px;
+}
+
+.header .job {
+    opacity: 0.7;
+    font-size: 15px;
+}
+
+/* FOTO POLOS */
+.header .photo {
+    width: 150px;
+    height: 190px;
+    overflow: hidden;
+}
+
+.header .photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* GARIS PEMISAH */
+.divider {
+    width: 70%;
+    height: 1px;
+    margin: 25px auto 30px;
+    background: linear-gradient(
+        to right,
+        transparent,
+        rgba(255,255,255,0.4),
+        transparent
+    );
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .header {
+        flex-direction: column-reverse;
+        text-align: center;
+        margin: 40px 20px 15px;
+    }
+
+    .divider {
+        width: 85%;
+    }
+}
+
+
 
         .about {
             margin: 40px 40px 0;
@@ -150,25 +211,37 @@
 
 <body>
 
+    <a href="index.html" class="btn-kembali">← Kembali</a>
+
     <div class="content">
 
-        <div class="photo">
-            <img src="Logo.png" alt="Foto Teman">
+        <!-- HEADER -->
+        <div class="header">
+            <div class="text">
+                <h1>Fadly Bagus Pramudya</h1>
+                <p class="job">Operator LiveStreaming</p>
+            </div>
+
+            <div class="photo">
+                <img src="Logo.png" alt="Foto Dya">
+            </div>
         </div>
 
+        <!-- GARIS PEMISAH -->
+        <div class="divider"></div>
+
+        <!-- ABOUT -->
         <div class="about">
             <h2>About Me</h2>
             <p>
-                Seseorang yang belajar menerima keadaan dan menjalani hidup dengan tenang.
-                Percaya bahwa setiap proses memiliki makna, dan apa pun yang terjadi adalah bagian dari rencana Allah
-                yang terbaik.
+                Seseorang yang belajar berdamai dengan keadaan dan menjalani hidup dengan penuh ketenangan. Yakin bahwa setiap perjalanan memiliki arti, dan segala yang terjadi adalah bagian dari rencana terbaik dari Allah.
             </p>
         </div>
 
- 
-
     </div>
-<a href="index.html" class="btn-kembali">← Kembali</a>
+
 </body>
+
+
 
 </html>
