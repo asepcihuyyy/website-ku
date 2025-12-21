@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Data Dya</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            background: radial-gradient(circle at top, #1f3b44, #0b1f24);
+            color: white;
+            overflow: hidden;
+            padding-top: 25px;
+            /* ⬅️ INI KUNCINYA */
+        }
+
+
+        /* FOTO */
+        .photo {
+            width: 170px;
+            height: 170px;
+            margin: 0px auto 15px;
+            /* ⬅️ jarak dari atas */
+            border-radius: 50%;
+            overflow: hidden;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+            animation: float 3s ease-in-out infinite;
+        }
+
+
+
+        .photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* HERO */
+        .hero {
+            height: calc(100vh - 250px);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            animation: fadeUp 1.2s ease;
+        }
+
+        .hero h1 {
+            font-size: 30px;
+            margin-bottom: 8px;
+        }
+
+        .hero h1 span {
+            color: #7dd3fc;
+        }
+
+        .hero p {
+            opacity: 0.75;
+            margin-bottom: 45px;
+        }
+
+        /* MENU */
+       .menu {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    max-width: 360px;
+    margin: 0 auto;
+}
+
+.btn {
+    position: static;
+    width: 100%;
+    text-align: center;
+    padding: 16px;
+    font-size: 16px;
+    border-radius: 40px;
+    text-decoration: none;
+    color: white;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: rgba(125,211,252,0.35);
+    transform: translateY(-3px);
+}
+
+
+
+
+        /* POSISI UNIK */
+        /* ATAS */
+        .b1 {
+            top: 0;
+            left: 0;
+        }
+
+        .b2 {
+            top: 0;
+            right: 0;
+        }
+
+        /* TENGAH */
+        .b3 {
+             bottom: 0;
+            left: 0;
+        }
+
+        /* BAWAH */
+        .b4 {
+            bottom: 0;
+            left: 0;
+        }
+
+        .b5 {
+            bottom: 0;
+            right: 0;
+        }
+
+
+        /* ANIMASI */
+        @keyframes float {
+            0% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+
+            100% {
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+
+    
+    </style>
+</head>
+
+<body>
+
+    <!-- FOTO -->
+    <div class="photo">
+        <img src="Logo.png" alt="Foto Dya">
+    </div>
+
+    <div class="hero">
+        <h1>Hawo, Aku <span>Bagus</span></h1>
+        <p>Selamat datang di dunia kecilku <br> <b><i>Simple Life, Big Dreams</i></b></p>
+
+        <div class="menu">
+            <a href="About_me.html" class="btn b1">About Me</a>
+            <a href="hobi.html" class="btn b2">Hobi</a>
+            <a href="mimpi.html" class="btn b3">Impian Ku</a>
+            <a href="life.html" class="btn b4">Daily Life</a>
+            <a href="Queto.html" class="btn b5">Quote Hidup</a>
+        </div>
+    </div>
+
+</body>
+
+</html>
